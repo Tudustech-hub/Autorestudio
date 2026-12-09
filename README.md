@@ -1,6 +1,6 @@
 <div align="center">
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/1-hero-dark.svg"><img src="assets/1-hero-light.svg" width="100%" alt="Autorestudio"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/1-hero-dark.svg"><img src="assets/1-hero-light.svg" width="100%" alt="autorestudio"></picture>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/2-text-dark.svg"><img src="assets/2-text-light.svg" width="100%" alt="What it does"></picture>
 
